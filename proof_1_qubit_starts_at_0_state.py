@@ -47,5 +47,9 @@ result = job.result()
 
 counts = result.get_counts()
 
-print("Result :: count: ", counts)
+print("Result :: counts: ", counts)
+
+# Sample output
+# Result :: counts:  {'0': 1000}
+
 
